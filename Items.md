@@ -1,5 +1,4 @@
-# Items
-## Dragon Magic Container
+# Dragon Magic Container
 Dragon Magic Containers can be equipped with "Upgrade Glyphs" through the "Ritual of Upgrade", which grant the wearer of the artifact the powers of the glyph. Example: If you fuse the Fly Glyph with your Dragon Mage Armor, you can now fly (as long as you have enough mana).
 
 <br>To benefit from your Dragon Magic Containers, you must wear a full set of the Dragon Mage Armor. Furthermore, the amount of Dragon Magic that you can add each containers is limited. To see the installed upgrades and the available points, simply hover over the item and hold SHIFT.
@@ -23,7 +22,7 @@ Dragon Magic Limit: 16
 Dragon Magic Limit: 16
 <br>In order to obtain the effects of the Glyps, You don't have to wear Dragon Mage Armor.
 
-## Other
+# Other
 ### Angel Ring (Fey only)
 With this amulet you can fly through the air like one of her angels without having to take off your armor.
 
