@@ -66,4 +66,4 @@ Automatically refills the wearer's hunger.
 Allows the player to swim significantly faster.
 
 ### Water Breathing
-Allows the user to breathe underwater
+Allows the user to breathe underwater.
