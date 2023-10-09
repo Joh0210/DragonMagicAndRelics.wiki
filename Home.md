@@ -15,70 +15,12 @@ The Codex has all the necessary information about the added elements.
 This armor is an upgrade of the faction armor. It takes over some of the properties of the base faction armor, but it can still be expanded with a variety of glyphs through rituals. Flying, damage boost, an increase in my mana capacity and a lot more!
 <br>Another way to maximize the potential of the Dragon Mage Armor is to fuse it with your spells!
 
-### New Items
-- Amulet of Dragon Power
-- Angel Ring (Fey only)
-- Bracelet of Friendship
-- Brimstone Chalk
-- Dragon Core
-- **Dragon Mage Armor with Upgrade Glyphs**
-- Faction Amulet
-- Fallen Angel Ring (Undead only)
-- Mana Cake
-- Mutandis
-- Purified Mutandis (Fey only)
-- Ring of Power
-- Ring of Ruling
-- Voidfeather Charm
-
-### New Blocks
-- Rift Emitter 
-
-### Armor Upgrades
-- Angel Flight
-- Burning Frenzy
-- Damage Boost
-- Damage Resistance
-- Elytra
-- Explosion Resistance
-- Fire Resistance (Minor & Major)
-- Fly
-- Health Boost
-- Jump
-- Kinetic Resistance
-- Mana Boost (Minor & Major)
-- Mana Regeneration
-- Meteor Jump
-- Mist Form
-- Movement Speed
-- Night Vision
-- Projectile Reflection
-- Reach Distance
-- Regeneration
-- Saturation
-- Swim Speed
-- Water Breathing
-
-### New Rituals
-- Ritual of Betrayal
-- Ritual of the Dragon Mage Armor
-- Ritual of the Phoenix
-- Ritual of Upgrade
-
-### New Spells
-- Alternative Recall (Council only)
-- At Mark (Shape)
-- Banish Rain
-- Conjure Lava
-- Conjure Storm
-- Conjure Water
-- Force Damage
-- Mark
-- Nightfall
-- Saturate (Fey only)
-- Sunrise
-- True Touch (Shape)
-- Ultimate Armor
+### New Stuff
+- [New Items](https://github.com/Joh0210/DragonMagicAndRelics/wiki/Items)
+- [New Blocks ](https://github.com/Joh0210/DragonMagicAndRelics/wiki/Blocks)
+- [Armor Upgrades](https://github.com/Joh0210/DragonMagicAndRelics/wiki/Armor-Upgrades)
+- [New Rituals](https://github.com/Joh0210/DragonMagicAndRelics/wiki/Rituals)
+- [New Spells](https://github.com/Joh0210/DragonMagicAndRelics/wiki/Spells)
 
 ### Commands
 - ```/dragonmagicandrelics addUpgrade <armor upgrade name> <level>```: Adds the selected upgrade to your Dragon Mage Armor at the selected level.
