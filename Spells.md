@@ -7,13 +7,15 @@ This shape activates the spell where I placed my mark. To do this, you need a Ru
 <br><br>When you use a Spell with this Shape and don't have a **Rune of Marking** in your off-Hand, you cast the spell in the location, saved by the **mark spell**.
 
 ### Banish Rain
-This spell allows you to change the weather to be clear blue skies. Reciting the magic words 'rain, rain, go away, come again another day' does not seem to have any extra effect.
+**Currently not craftable!**
+<br>This spell allows you to change the weather to be clear blue skies. Reciting the magic words 'rain, rain, go away, come again another day' does not seem to have any extra effect.
 
 ### Conjure Lava
 You can use my power to summon a small amount of the Infernal Lakes.
 
 ### Conjure Storm
-I can use this spell to summon a torrent of rain. If I increase the magnitude, it will cause a thunderstorm.
+**Currently not craftable!**
+<br>I can use this spell to summon a torrent of rain. If I increase the magnitude, it will cause a thunderstorm.
 
 ### Conjure Water
 Water, the source of all life, and you can summon it whenever you need it.
