@@ -51,5 +51,8 @@ A mysterious powder that causes the cells of the plants to mutate. This allows p
 ### Purified Mutandis (Fey only)
 The Fey can refine Mutandis even further, so it only produces Magical Flowers.
 
+### Staff of the Weather Fairy
+An artifact that can be found and gives the user the ability to change the weather.
+
 ### Voidfeather Charm
 This charm brings you back to your bed if you fall into the endless nothingness of the void.
