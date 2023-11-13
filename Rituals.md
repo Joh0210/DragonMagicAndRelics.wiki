@@ -1,3 +1,7 @@
+### Ritual of Artifact Trade
+Even if you're lucky enough to find one of the untold artifacts, it might not be the one you want.
+<br>With this ritual you can trade it with another artifact.
+
 ### Ritual of Betrayal
 Your faction brought you to where you are today. But isn't your potential higher? Couldn't you reach more? Is your faction holding me back? Maybe you should free yourself from this burden.
 <br><br>**WARNING:** With this ritual you free yourself from your faction. But I'm also losing every step I've made since then!
