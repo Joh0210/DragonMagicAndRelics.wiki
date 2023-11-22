@@ -33,7 +33,7 @@ In addition to negative effects, it also protects you from spells cast via the C
 With this amulet you can fly through the air like one of her angels without having to take off your armor.
 
 ### Belt of the Minotaur
-A Major Attack, but at what cost?! With this belt I deal double damage but also suffer double damage!
+A Major Attack, but at what cost?! With this belt you deal double damage but also suffer double damage!
 
 ### Bracelet of Friendship 
 Wearing this bracelet will spare my allies if it would end up as collateral damage, by me. Using a **player charm** in the bracelet, I mark a player as my ally.
@@ -45,7 +45,8 @@ If you have too many Brimstone Charms and your broken chalk is bothering you, yo
 This item can be obtained by slaying the Titan of the End. The ender dragon!
 
 ### Faction Amulet
-With this amulet I make peace with the other factions. I don't have to worry about enemies running around or even raids.\\n\\nBut the peace is fragile. An attack from my side declares war!
+With this amulet I make peace with the other factions. I don't have to worry about enemies running around or even raids.
+<br><br>But the peace is fragile. An attack from my side declares war!
 
 ### Fallen Angel Ring (Undead only)
 With this amulet you can fly through the air like one of her angels without having to take off your armor.
