@@ -21,6 +21,11 @@ You can use my power to summon a small amount of the Infernal Lakes.
 Water, the source of all life, and you can summon it whenever you need it.
 <br>You believe that with enough effort, I can even produce water despite infernal heat. [This can be adjusted in the confings]
 
+### Curse (Shape)
+This shape allows you to curse other players from a distance, even if you can't see them.
+<br>If you hold a player charm in your hand and it is within range (Range Mod * 20), the charm will be destroyed, but the spell will hit the player.
+<br><br>However, to escape the curse, you can protect yourself with an Amulet of Curse Protection.
+
 ### Force Damage
 Should your enemies wear armor, you'll just let their armor crush them!
 <br>This spell deals physical damage to opponents, some of which can be absorbed by armor. In addition, the opponent is thrown back a bit, which can cause additional impact damage. 
@@ -28,7 +33,8 @@ Should your enemies wear armor, you'll just let their armor crush them!
 <br><br>Lesser Magnitude increases the recoil the spell applies.
 
 ### Mark
-With this spell you can scribe the Rune of Marking. The place where the spell hits is marked in the rune.
+When you hit a Player with the spell and have an Player Charm in my Offhand, the charm will be bound to the player. (Can be deactivated via Config)
+<br>With this spell you can scribe the Rune of Marking. The place where the spell hits is marked in the rune.
 <br><br>If you don't have a Rune of Marking in my hand, I memorize its location and can reuse it for other spells. In each dimension I can remember exactly one position.<br><br>**Compatible Spells**: Alternative Recall or At Mark.
 
 ### Nightfall
