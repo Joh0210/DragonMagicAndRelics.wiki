@@ -23,8 +23,17 @@ Dragon Magic Limit: 16
 <br>In order to obtain the effects of the Glyps, You don't have to wear Dragon Mage Armor.
 
 # Other
+### Amulet of Curse Protection
+Magic has controlled you in many places, but you will no longer bow to it for its sake!
+<br>If a negative effect were to burden you, the crystal's mana would offset the obstacle and protect you from it. However, the amulet cannot protect me from effects that last too long.
+
+In addition to negative effects, it also protects you from spells cast via the Curse Shape.
+
 ### Angel Ring (Fey only)
 With this amulet you can fly through the air like one of her angels without having to take off your armor.
+
+### Belt of the Minotaur
+A Major Attack, but at what cost?! With this belt I deal double damage but also suffer double damage!
 
 ### Bracelet of Friendship 
 Wearing this bracelet will spare my allies if it would end up as collateral damage, by me. Using a **player charm** in the bracelet, I mark a player as my ally.
@@ -52,7 +61,7 @@ A mysterious powder that causes the cells of the plants to mutate. This allows p
 The Fey can refine Mutandis even further, so it only produces Magical Flowers.
 
 ### Staff of the Weather Fairy
-An artifact that can be found and gives the user the ability to change the weather.
+An relic that can be found and gives the user the ability to change the weather.
 
 ### Voidfeather Charm
 This charm brings you back to your bed if you fall into the endless nothingness of the void.
