@@ -62,6 +62,12 @@ Permanently regenerates some HP of the user.
 ### Saturation
 Automatically refills the wearer's hunger.
 
+### Sorcerers Pride
+Increases castet Spells Attributes:
+- Magnitude +0.5
+- Damage +3
+- Duration: +30%"
+
 ### Swim Speed
 Allows the player to swim significantly faster.
 
