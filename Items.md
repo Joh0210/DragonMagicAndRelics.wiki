@@ -32,6 +32,9 @@ In addition to negative effects, it also protects you from spells cast via the C
 ### Angel Ring (Fey only)
 With this amulet you can fly through the air like one of her angels without having to take off your armor.
 
+### Belt of the Centaur
+Small damage, but at what cost?! With this belt you take half the damage, but you also deal only half the damage!
+
 ### Belt of the Minotaur
 A Major Attack, but at what cost?! With this belt you deal double damage but also suffer double damage!
 
